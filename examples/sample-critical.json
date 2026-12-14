@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "certificates": [
+    {
+      "id": "certificate-1",
+      "criticality": "critical",
+      "algorithm_inventory_complete": false,
+      "hybrid_or_pqc_plan": false,
+      "chain_size_tested": false,
+      "hsm_pqc_support": false,
+      "automation_renewal": false,
+      "crypto_agility_tested": false,
+      "long_lived_certs_prioritised": false,
+      "client_compatibility_checked": false
+    },
+    {
+      "id": "certificate-2",
+      "criticality": "high",
+      "algorithm_inventory_complete": false,
+      "hybrid_or_pqc_plan": false,
+      "chain_size_tested": false,
+      "hsm_pqc_support": false,
+      "automation_renewal": false,
+      "crypto_agility_tested": false,
+      "long_lived_certs_prioritised": false,
+      "client_compatibility_checked": false
+    },
+    {
+      "id": "certificate-3",
+      "criticality": "medium",
+      "algorithm_inventory_complete": false,
+      "hybrid_or_pqc_plan": false,
+      "chain_size_tested": false,
+      "hsm_pqc_support": false,
+      "automation_renewal": false,
+      "crypto_agility_tested": false,
+      "long_lived_certs_prioritised": false,
+      "client_compatibility_checked": false
+    }
+  ]
+}

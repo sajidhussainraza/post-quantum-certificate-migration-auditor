@@ -1,0 +1,125 @@
+{
+  "tool": "post-quantum-certificate-migration-auditor",
+  "version": "1.0.0",
+  "title": "Post Quantum Certificate Migration Auditor",
+  "organization": "Example Organization",
+  "score": 49.2,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "certificate-1",
+      "score": 48.0,
+      "label": "critical"
+    },
+    {
+      "id": "certificate-2",
+      "score": 52.0,
+      "label": "high"
+    },
+    {
+      "id": "certificate-3",
+      "score": 48.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "certificate-1",
+      "id": "algorithm_inventory_complete",
+      "title": "Algorithm inventory incomplete",
+      "detail": "You cannot migrate certificates you have not found.",
+      "fix": "Inventory every certificate, algorithm, key size and owner."
+    },
+    {
+      "severity": "critical",
+      "subject": "certificate-2",
+      "id": "hybrid_or_pqc_plan",
+      "title": "No hybrid or PQC plan",
+      "detail": "Classical-only chains face harvest-now-decrypt-later exposure.",
+      "fix": "Plan hybrid classical+PQC chains for long-lived trust anchors."
+    },
+    {
+      "severity": "critical",
+      "subject": "certificate-3",
+      "id": "algorithm_inventory_complete",
+      "title": "Algorithm inventory incomplete",
+      "detail": "You cannot migrate certificates you have not found.",
+      "fix": "Inventory every certificate, algorithm, key size and owner."
+    },
+    {
+      "severity": "high",
+      "subject": "certificate-1",
+      "id": "automation_renewal",
+      "title": "Renewal is not automated",
+      "detail": "Manual renewal cannot keep pace with shorter, larger certs.",
+      "fix": "Automate issuance and renewal end to end."
+    },
+    {
+      "severity": "high",
+      "subject": "certificate-1",
+      "id": "chain_size_tested",
+      "title": "Larger PQC chain size not tested",
+      "detail": "PQC signatures inflate handshakes and break middleboxes.",
+      "fix": "Test full-chain size against clients, proxies and MTU limits."
+    },
+    {
+      "severity": "high",
+      "subject": "certificate-2",
+      "id": "hsm_pqc_support",
+      "title": "HSM lacks PQC support",
+      "detail": "Keys that cannot move to PQC HSMs block the whole migration.",
+      "fix": "Confirm HSM firmware roadmap for ML-DSA and ML-KEM."
+    },
+    {
+      "severity": "high",
+      "subject": "certificate-3",
+      "id": "automation_renewal",
+      "title": "Renewal is not automated",
+      "detail": "Manual renewal cannot keep pace with shorter, larger certs.",
+      "fix": "Automate issuance and renewal end to end."
+    },
+    {
+      "severity": "high",
+      "subject": "certificate-3",
+      "id": "chain_size_tested",
+      "title": "Larger PQC chain size not tested",
+      "detail": "PQC signatures inflate handshakes and break middleboxes.",
+      "fix": "Test full-chain size against clients, proxies and MTU limits."
+    },
+    {
+      "severity": "medium",
+      "subject": "certificate-1",
+      "id": "long_lived_certs_prioritised",
+      "title": "Long-lived certificates not prioritised",
+      "detail": "Root and code-signing certs outlive the quantum transition.",
+      "fix": "Prioritise roots, intermediates and signing certificates first."
+    },
+    {
+      "severity": "medium",
+      "subject": "certificate-2",
+      "id": "crypto_agility_tested",
+      "title": "Crypto agility not tested",
+      "detail": "Hard-coded algorithms turn migration into a rewrite.",
+      "fix": "Test algorithm swap in staging without code changes."
+    },
+    {
+      "severity": "medium",
+      "subject": "certificate-3",
+      "id": "long_lived_certs_prioritised",
+      "title": "Long-lived certificates not prioritised",
+      "detail": "Root and code-signing certs outlive the quantum transition.",
+      "fix": "Prioritise roots, intermediates and signing certificates first."
+    },
+    {
+      "severity": "low",
+      "subject": "certificate-2",
+      "id": "client_compatibility_checked",
+      "title": "Client compatibility not checked",
+      "detail": "Legacy clients reject unknown signature algorithms.",
+      "fix": "Check client support and plan dual-chain serving where needed."
+    }
+  ]
+}

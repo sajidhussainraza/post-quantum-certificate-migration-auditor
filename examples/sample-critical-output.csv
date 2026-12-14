@@ -1,0 +1,25 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,certificate-1,algorithm_inventory_complete,Algorithm inventory incomplete,You cannot migrate certificates you have not found.,"Inventory every certificate, algorithm, key size and owner.",0.0,F,CRITICAL
+critical,certificate-1,hybrid_or_pqc_plan,No hybrid or PQC plan,Classical-only chains face harvest-now-decrypt-later exposure.,Plan hybrid classical+PQC chains for long-lived trust anchors.,0.0,F,CRITICAL
+critical,certificate-2,algorithm_inventory_complete,Algorithm inventory incomplete,You cannot migrate certificates you have not found.,"Inventory every certificate, algorithm, key size and owner.",0.0,F,CRITICAL
+critical,certificate-2,hybrid_or_pqc_plan,No hybrid or PQC plan,Classical-only chains face harvest-now-decrypt-later exposure.,Plan hybrid classical+PQC chains for long-lived trust anchors.,0.0,F,CRITICAL
+critical,certificate-3,algorithm_inventory_complete,Algorithm inventory incomplete,You cannot migrate certificates you have not found.,"Inventory every certificate, algorithm, key size and owner.",0.0,F,CRITICAL
+critical,certificate-3,hybrid_or_pqc_plan,No hybrid or PQC plan,Classical-only chains face harvest-now-decrypt-later exposure.,Plan hybrid classical+PQC chains for long-lived trust anchors.,0.0,F,CRITICAL
+high,certificate-1,automation_renewal,Renewal is not automated,"Manual renewal cannot keep pace with shorter, larger certs.",Automate issuance and renewal end to end.,0.0,F,CRITICAL
+high,certificate-1,chain_size_tested,Larger PQC chain size not tested,PQC signatures inflate handshakes and break middleboxes.,"Test full-chain size against clients, proxies and MTU limits.",0.0,F,CRITICAL
+high,certificate-1,hsm_pqc_support,HSM lacks PQC support,Keys that cannot move to PQC HSMs block the whole migration.,Confirm HSM firmware roadmap for ML-DSA and ML-KEM.,0.0,F,CRITICAL
+high,certificate-2,automation_renewal,Renewal is not automated,"Manual renewal cannot keep pace with shorter, larger certs.",Automate issuance and renewal end to end.,0.0,F,CRITICAL
+high,certificate-2,chain_size_tested,Larger PQC chain size not tested,PQC signatures inflate handshakes and break middleboxes.,"Test full-chain size against clients, proxies and MTU limits.",0.0,F,CRITICAL
+high,certificate-2,hsm_pqc_support,HSM lacks PQC support,Keys that cannot move to PQC HSMs block the whole migration.,Confirm HSM firmware roadmap for ML-DSA and ML-KEM.,0.0,F,CRITICAL
+high,certificate-3,automation_renewal,Renewal is not automated,"Manual renewal cannot keep pace with shorter, larger certs.",Automate issuance and renewal end to end.,0.0,F,CRITICAL
+high,certificate-3,chain_size_tested,Larger PQC chain size not tested,PQC signatures inflate handshakes and break middleboxes.,"Test full-chain size against clients, proxies and MTU limits.",0.0,F,CRITICAL
+high,certificate-3,hsm_pqc_support,HSM lacks PQC support,Keys that cannot move to PQC HSMs block the whole migration.,Confirm HSM firmware roadmap for ML-DSA and ML-KEM.,0.0,F,CRITICAL
+medium,certificate-1,crypto_agility_tested,Crypto agility not tested,Hard-coded algorithms turn migration into a rewrite.,Test algorithm swap in staging without code changes.,0.0,F,CRITICAL
+medium,certificate-1,long_lived_certs_prioritised,Long-lived certificates not prioritised,Root and code-signing certs outlive the quantum transition.,"Prioritise roots, intermediates and signing certificates first.",0.0,F,CRITICAL
+medium,certificate-2,crypto_agility_tested,Crypto agility not tested,Hard-coded algorithms turn migration into a rewrite.,Test algorithm swap in staging without code changes.,0.0,F,CRITICAL
+medium,certificate-2,long_lived_certs_prioritised,Long-lived certificates not prioritised,Root and code-signing certs outlive the quantum transition.,"Prioritise roots, intermediates and signing certificates first.",0.0,F,CRITICAL
+medium,certificate-3,crypto_agility_tested,Crypto agility not tested,Hard-coded algorithms turn migration into a rewrite.,Test algorithm swap in staging without code changes.,0.0,F,CRITICAL
+medium,certificate-3,long_lived_certs_prioritised,Long-lived certificates not prioritised,Root and code-signing certs outlive the quantum transition.,"Prioritise roots, intermediates and signing certificates first.",0.0,F,CRITICAL
+low,certificate-1,client_compatibility_checked,Client compatibility not checked,Legacy clients reject unknown signature algorithms.,Check client support and plan dual-chain serving where needed.,0.0,F,CRITICAL
+low,certificate-2,client_compatibility_checked,Client compatibility not checked,Legacy clients reject unknown signature algorithms.,Check client support and plan dual-chain serving where needed.,0.0,F,CRITICAL
+low,certificate-3,client_compatibility_checked,Client compatibility not checked,Legacy clients reject unknown signature algorithms.,Check client support and plan dual-chain serving where needed.,0.0,F,CRITICAL

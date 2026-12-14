@@ -1,0 +1,86 @@
+Post Quantum Certificate Migration Auditor
+==========================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - certificate-1: 0.0/100 (critical)
+  - certificate-2: 0.0/100 (high)
+  - certificate-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] certificate-1: Algorithm inventory incomplete
+  You cannot migrate certificates you have not found.
+  Fix: Inventory every certificate, algorithm, key size and owner.
+[CRITICAL] certificate-1: No hybrid or PQC plan
+  Classical-only chains face harvest-now-decrypt-later exposure.
+  Fix: Plan hybrid classical+PQC chains for long-lived trust anchors.
+[CRITICAL] certificate-2: Algorithm inventory incomplete
+  You cannot migrate certificates you have not found.
+  Fix: Inventory every certificate, algorithm, key size and owner.
+[CRITICAL] certificate-2: No hybrid or PQC plan
+  Classical-only chains face harvest-now-decrypt-later exposure.
+  Fix: Plan hybrid classical+PQC chains for long-lived trust anchors.
+[CRITICAL] certificate-3: Algorithm inventory incomplete
+  You cannot migrate certificates you have not found.
+  Fix: Inventory every certificate, algorithm, key size and owner.
+[CRITICAL] certificate-3: No hybrid or PQC plan
+  Classical-only chains face harvest-now-decrypt-later exposure.
+  Fix: Plan hybrid classical+PQC chains for long-lived trust anchors.
+[HIGH] certificate-1: Renewal is not automated
+  Manual renewal cannot keep pace with shorter, larger certs.
+  Fix: Automate issuance and renewal end to end.
+[HIGH] certificate-1: Larger PQC chain size not tested
+  PQC signatures inflate handshakes and break middleboxes.
+  Fix: Test full-chain size against clients, proxies and MTU limits.
+[HIGH] certificate-1: HSM lacks PQC support
+  Keys that cannot move to PQC HSMs block the whole migration.
+  Fix: Confirm HSM firmware roadmap for ML-DSA and ML-KEM.
+[HIGH] certificate-2: Renewal is not automated
+  Manual renewal cannot keep pace with shorter, larger certs.
+  Fix: Automate issuance and renewal end to end.
+[HIGH] certificate-2: Larger PQC chain size not tested
+  PQC signatures inflate handshakes and break middleboxes.
+  Fix: Test full-chain size against clients, proxies and MTU limits.
+[HIGH] certificate-2: HSM lacks PQC support
+  Keys that cannot move to PQC HSMs block the whole migration.
+  Fix: Confirm HSM firmware roadmap for ML-DSA and ML-KEM.
+[HIGH] certificate-3: Renewal is not automated
+  Manual renewal cannot keep pace with shorter, larger certs.
+  Fix: Automate issuance and renewal end to end.
+[HIGH] certificate-3: Larger PQC chain size not tested
+  PQC signatures inflate handshakes and break middleboxes.
+  Fix: Test full-chain size against clients, proxies and MTU limits.
+[HIGH] certificate-3: HSM lacks PQC support
+  Keys that cannot move to PQC HSMs block the whole migration.
+  Fix: Confirm HSM firmware roadmap for ML-DSA and ML-KEM.
+[MEDIUM] certificate-1: Crypto agility not tested
+  Hard-coded algorithms turn migration into a rewrite.
+  Fix: Test algorithm swap in staging without code changes.
+[MEDIUM] certificate-1: Long-lived certificates not prioritised
+  Root and code-signing certs outlive the quantum transition.
+  Fix: Prioritise roots, intermediates and signing certificates first.
+[MEDIUM] certificate-2: Crypto agility not tested
+  Hard-coded algorithms turn migration into a rewrite.
+  Fix: Test algorithm swap in staging without code changes.
+[MEDIUM] certificate-2: Long-lived certificates not prioritised
+  Root and code-signing certs outlive the quantum transition.
+  Fix: Prioritise roots, intermediates and signing certificates first.
+[MEDIUM] certificate-3: Crypto agility not tested
+  Hard-coded algorithms turn migration into a rewrite.
+  Fix: Test algorithm swap in staging without code changes.
+[MEDIUM] certificate-3: Long-lived certificates not prioritised
+  Root and code-signing certs outlive the quantum transition.
+  Fix: Prioritise roots, intermediates and signing certificates first.
+[LOW] certificate-1: Client compatibility not checked
+  Legacy clients reject unknown signature algorithms.
+  Fix: Check client support and plan dual-chain serving where needed.
+[LOW] certificate-2: Client compatibility not checked
+  Legacy clients reject unknown signature algorithms.
+  Fix: Check client support and plan dual-chain serving where needed.
+[LOW] certificate-3: Client compatibility not checked
+  Legacy clients reject unknown signature algorithms.
+  Fix: Check client support and plan dual-chain serving where needed.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.
